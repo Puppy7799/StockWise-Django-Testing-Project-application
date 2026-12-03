@@ -1,0 +1,1 @@
+# StockWise-Django-Testing-Project-application
